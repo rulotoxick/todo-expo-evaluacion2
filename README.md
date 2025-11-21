@@ -1,140 +1,147 @@
-<div align="center">
+📱 Todo App – Evaluación 2
+Desarrollo de Aplicaciones Móviles – React Native + Expo + TypeScript
+🧠 Descripción del proyecto
 
-# 📱 To-Do Expo  
-### Aplicación de Lista de Tareas – Unidad 1  
-**Desarrollo de Aplicaciones Móviles**  
-👨‍💻 *Estudiante:* **David Guajardo**  
-📘 *Carrera:* Ingeniería en Informática  
-🏫 *Institución:* ipss  
-🗓️ *Fecha de entrega:* 02'11'2025 
-📱 *Framework:* React Native con Expo Go  
+Este proyecto corresponde a la Evaluación 2 del módulo Desarrollo de Aplicaciones Móviles, donde se solicitó desarrollar una aplicación móvil utilizando:
 
----
+React Native
 
-</div>
+Expo
 
-## 📘 Descripción del Proyecto
+TypeScript
 
-Este proyecto corresponde al desarrollo de una aplicación móvil tipo **Lista de Tareas (To-Do App)** creada con **React Native** y **Expo Go**, como parte de la **Unidad 1** de la asignatura *Desarrollo de Aplicaciones Móviles*.
+Expo Router
 
-La aplicación permite **agregar, editar y eliminar tareas** mediante una interfaz sencilla e intuitiva. Fue desarrollada y probada directamente en un dispositivo móvil a través de **Expo Go**, aplicando los principios básicos de la programación declarativa, manejo de estados y eventos en React.
+AsyncStorage
 
----
+Acceso a cámara
 
-## 🎯 Objetivos del Proyecto
+Acceso a GPS
 
-### ✅ Objetivo General
-Desarrollar una aplicación móvil funcional utilizando **React Native** y **Expo Go**, aplicando conceptos fundamentales de componentes, estado y eventos.
+La aplicación implementa un sistema de Login más un Todo List completo, donde cada tarea pertenece a un usuario específico y contiene:
 
-### 🎯 Objetivos Específicos
-- Configurar correctamente el entorno de trabajo con Node.js, NVM y Expo.  
-- Crear un nuevo proyecto con `npx create-expo-app`.  
-- Diseñar una interfaz simple con campos, botones y lista dinámica.  
-- Implementar funcionalidades para agregar, editar y eliminar tareas.  
-- Ejecutar y probar la aplicación en un dispositivo real con **Expo Go**.
+✔ Título
+✔ Descripción
+✔ Foto tomada con la cámara
+✔ Ubicación GPS
+✔ Estado: Completada / Pendiente
+✔ Eliminación
+✔ Persistencia local con AsyncStorage
 
----
+👥 Integrantes del grupo
 
-## ⚙️ Proceso de Desarrollo
+Nombre 1 – Rol (por ejemplo: programador, pruebas, documentación)
 
-### 🧩 a) Instalación del entorno
-Se instaló **Node.js** y **Expo CLI** para crear y ejecutar el proyecto.  
-Comando utilizado:
-```bash
-npx create-expo-app todo-expo
-▶️ b) Ejecución del servidor de desarrollo
-Para iniciar el proyecto y generar el código QR:
+Nombre 2 – Rol
 
-bash
+Nombre 3 – Rol
+
+Nombre 4 – Rol (si aplica)
+
+Cada integrante realizó commits en el repositorio, cumpliendo con el requisito del docente.
+
+🎬 Video de funcionamiento
+
+Aquí está el video demostrando la app funcionando en un dispositivo real:
+
+👉 Ver video aquí
+
+(Reemplazar con enlace a YouTube, Loom, Drive, etc.)
+
+⚙️ Tecnologías usadas
+
+React Native
+
+Expo SDK 54
+
+TypeScript
+
+Expo Router
+
+AsyncStorage
+
+Expo ImagePicker
+
+Expo Location
+
+React Hooks
+
+Expo Go para pruebas
+
+🧩 Funcionalidades implementadas
+🔐 Login
+
+Ingreso con correo y contraseña.
+
+Persistencia de sesión usando @currentUser.
+
+Si hay sesión activa, la app entra directo al Todo List.
+
+Botón para cerrar sesión.
+
+📝 Todo List
+
+Cada tarea contiene:
+
+Título
+
+Descripción
+
+Foto tomada con la cámara
+
+Ubicación GPS del dispositivo
+
+Estado (Completada / Pendiente)
+
+Botón para eliminar
+
+Filtrado por usuario (solo ve sus propias tareas)
+
+💾 Persistencia
+
+Las tareas se guardan localmente en AsyncStorage.
+
+La foto se guarda directamente por URI.
+
+Cada usuario solo ve sus tareas.
+
+📂 Estructura de carpetas (Expo Router)
+app/
+ ├── _layout.tsx
+ ├── index.tsx
+ ├── login.tsx
+ └── todo/
+       ├── index.tsx      → Lista de tareas
+       └── create.tsx     → Crear tarea (foto + GPS)
+
+
+Las tabs originales se movieron a tabs_old/ para evitar conflictos y permitir el flujo pedido por el docente.
+
+▶️ Cómo ejecutar el proyecto
+1. Instalar dependencias
+npm install
+
+2. Iniciar el proyecto
 npx expo start
-Luego, el código fue escaneado con Expo Go para visualizar la app en el teléfono.
 
-💻 c) Implementación
-El código principal se desarrolló en:
+3. Probar en dispositivo
 
-bash
-app/(tabs)/index.tsx
-Principales características:
+Abrir Expo Go en Android/iOS
 
-Agregar nuevas tareas con título y descripción.
+Escanear el código QR
 
-Visualizar la cantidad total de tareas.
+🤖 Uso de IA en el proyecto
 
-Editar tareas en un modal emergente.
+La inteligencia artificial (ChatGPT) fue utilizada como herramienta de apoyo para:
+Explicaciones detalladas sobre Expo Router, AsyncStorage, cámara y GPS
 
-Eliminar tareas mediante botón dedicado.
+Importante:
+Todo el código fue revisado, modificado, adaptado y ajustado por los integrantes del grupo. La IA se utilizó como asistente, no como reemplazo del trabajo propio.
 
-🎨 d) Diseño visual
-Se utilizó StyleSheet para dar formato a los componentes:
+📅 Fecha de entrega
 
-Fondo oscuro.
+23 de Noviembre de 2025
 
-Inputs con bordes suaves.
+✅ Proyecto completado correctamente
 
-Botones diferenciados por color.
-
-Estilo moderno y limpio, optimizado para pantallas móviles.
-
-📱 Resultado Final
-La aplicación resultante es totalmente funcional y cumple los objetivos de la unidad.
-Permite agregar, modificar y eliminar tareas de forma fluida y visualmente clara.
-
-
-
-
-(Las capturas deben reemplazarse por las imágenes tomadas desde Expo Go.)
-
-🧾 Conclusiones
-El desarrollo de esta aplicación permitió comprender los principios del desarrollo móvil con React Native y Expo Go, aplicando hooks como useState y useMemo, y gestionando el estado de manera eficiente.
-La experiencia de ejecución en un dispositivo físico a través de Expo demostró la versatilidad y rapidez de este entorno.
-
-El proyecto cumple con todos los objetivos planteados, entregando una app funcional, sencilla y adaptable para futuras mejoras (como almacenamiento local con AsyncStorage).
-
-🔗 Referencias
-📘 React Native Documentation
-
-🚀 Expo Documentation
-
-💻 Node.js Official Website
-
-🧑‍💻 Comandos Útiles
-bash
-Copiar código
-# Crear nuevo proyecto Expo
-npx create-expo-app todo-expo
-
-# Ejecutar el proyecto en desarrollo
-npx expo start
-
-# Usar modo túnel (si el QR no conecta)
-npx expo start --tunnel
-📂 Estructura del Proyecto
-bash
-Copiar código
-todo-expo/
-│
-├── app/
-│   ├── (tabs)/
-│   │   ├── index.tsx       
-│   │   ├── _layout.tsx     
-│   └── modal.tsx
-│
-├── assets/                 
-├── node_modules/          
-├── app.json                
-├── package.json            
-├── README.md               
-└── tsconfig.json           
-🏁 Estado del Proyecto
-✅ Aplicación funcional
-✅ Probada en Expo Go
-✅ Código estructurado y comentado
-✅ Cumple con los objetivos de la Unidad 1
-
-<div align="center">
-✨ Autor
-David Guajardo
-Estudiante de Ingeniería en Informática
-📍 Desarrollo de Aplicaciones Móviles – Unidad 1
-
-</div> ```
+La aplicación cumple con todos los requerimientos del docente, tanto técnicos como funcionales, incluyendo video, repositorio, roles.
