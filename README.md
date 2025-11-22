@@ -30,23 +30,12 @@ La aplicación implementa un sistema de Login más un Todo List completo, donde 
 
 👥 Integrantes del grupo
 
-Nombre 1 – Rol (por ejemplo: programador, pruebas, documentación)
-
-Nombre 2 – Rol
-
-Nombre 3 – Rol
-
-Nombre 4 – Rol (si aplica)
-
-Cada integrante realizó commits en el repositorio, cumpliendo con el requisito del docente.
+-David Guajardo Miranda
 
 🎬 Video de funcionamiento
 
-Aquí está el video demostrando la app funcionando en un dispositivo real:https://youtube.com/shorts/bgYQ7CybO3o?si=XWW5kqb3n3mE_t9e
-
-👉 Ver video aquí
-
-(Reemplazar con enlace a YouTube, Loom, Drive, etc.)
+Aquí está el video demostrando la app funcionando en un dispositivo real
+https://youtube.com/shorts/bgYQ7CybO3o?si=XWW5kqb3n3mE_t9e
 
 ⚙️ Tecnologías usadas
 
@@ -135,13 +124,7 @@ Escanear el código QR
 La inteligencia artificial (ChatGPT) fue utilizada como herramienta de apoyo para:
 Explicaciones detalladas sobre Expo Router, AsyncStorage, cámara y GPS
 
-Importante:
-Todo el código fue revisado, modificado, adaptado y ajustado por los integrantes del grupo. La IA se utilizó como asistente, no como reemplazo del trabajo propio.
 
 📅 Fecha de entrega
 
 23 de Noviembre de 2025
-
-✅ Proyecto completado correctamente
-
-La aplicación cumple con todos los requerimientos del docente, tanto técnicos como funcionales, incluyendo video, repositorio, roles.
