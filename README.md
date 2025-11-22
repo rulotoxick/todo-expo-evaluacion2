@@ -42,7 +42,7 @@ Cada integrante realizó commits en el repositorio, cumpliendo con el requisito 
 
 🎬 Video de funcionamiento
 
-Aquí está el video demostrando la app funcionando en un dispositivo real:
+Aquí está el video demostrando la app funcionando en un dispositivo real:https://youtube.com/shorts/bgYQ7CybO3o?si=XWW5kqb3n3mE_t9e
 
 👉 Ver video aquí
 
